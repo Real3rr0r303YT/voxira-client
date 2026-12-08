@@ -112,6 +112,10 @@ Change colors or shapes in the script and run it again to update the textures.
 
 The website lives in `website/` and is deployed to GitHub Pages on every change to `main`.
 
+## Support
+
+[![Buy Me a Coffee](https://img.shields.io/badge/Buy%20Me%20a%20Coffee-3rr0r303YT-D71921?logo=buymeacoffee&logoColor=white)](https://buymeacoffee.com/3rr0r303YT)
+
 ## License
 
 [GPL-3.0](LICENSE). Not affiliated with Mojang or Microsoft.

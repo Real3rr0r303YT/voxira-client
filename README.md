@@ -20,6 +20,7 @@ A lightweight, open-source PvP and quality-of-life client for **Minecraft 26.3**
 | Clock | HUD | Real-world time (12 h / 24 h) |
 | Speed | HUD | Movement speed in blocks per second |
 | Server Address | HUD | Which server you are on |
+| Session Time | HUD | How long you have been on the current world or server |
 | Zoom | Visual | Hold **C**, scroll to change zoom level |
 | Fullbright | Visual | Full brightness without a gamma hack |
 | Custom Crosshair | Visual | Style, color, size, gap, thickness, outline |

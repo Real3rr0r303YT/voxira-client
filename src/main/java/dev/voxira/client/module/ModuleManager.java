@@ -3,6 +3,7 @@ package dev.voxira.client.module;
 import dev.voxira.client.module.hud.ArmorStatusModule;
 import dev.voxira.client.module.hud.CoordinatesModule;
 import dev.voxira.client.module.hud.CpsModule;
+import dev.voxira.client.module.hud.SessionTimeModule;
 import dev.voxira.client.module.hud.FpsModule;
 import dev.voxira.client.module.hud.HudModule;
 import dev.voxira.client.module.hud.KeystrokesModule;
@@ -35,6 +36,7 @@ public final class ModuleManager {
     public final ClockModule clock = add(new ClockModule());
     public final SpeedModule speed = add(new SpeedModule());
     public final ServerModule server = add(new ServerModule());
+    public final SessionTimeModule sessionTime = add(new SessionTimeModule());
     public final ZoomModule zoom = add(new ZoomModule());
     public final FullbrightModule fullbright = add(new FullbrightModule());
     public final CrosshairModule crosshair = add(new CrosshairModule());

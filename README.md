@@ -119,3 +119,9 @@ The website lives in `website/` and is deployed to GitHub Pages on every change 
 ## License
 
 [GPL-3.0](LICENSE). Not affiliated with Mojang or Microsoft.
+
+## License
+
+Copyright (C) 2026 Real3rr0r303YT
+
+Licensed under the GNU General Public License v3.0 (GPLv3). See [LICENSE](LICENSE).
